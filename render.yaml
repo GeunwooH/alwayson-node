@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: alwayson-node
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.mjs
+    envVars:
+      - key: EXEC_TOKEN
+        sync: false
